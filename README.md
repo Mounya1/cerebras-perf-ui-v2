@@ -1,6 +1,6 @@
 # Cerebras Performance Explorer
 
-> **Live URL:** *[paste your Vercel URL here after deployment]*
+> **Live URL:** *https://cerebras-perf-ui-v2.vercel.app/*
 
 A performance projection dashboard for Cerebras inference workloads. Upload `.xlsx` perf sweep files and instantly compare models across traffic profiles — with separate views for **customers** (go/no-go signals) and **engineers** (full projection diagnostics).
 
